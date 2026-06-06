@@ -1,0 +1,16 @@
+C:\Users\Pauliniment\source\repos\Bohol-SearchSort\Bohol-SearchSort\bin\Debug\Bohol-SearchSort.exe.config
+C:\Users\Pauliniment\source\repos\Bohol-SearchSort\Bohol-SearchSort\bin\Debug\Bohol-SearchSort.exe
+C:\Users\Pauliniment\source\repos\Bohol-SearchSort\Bohol-SearchSort\bin\Debug\Bohol-SearchSort.pdb
+C:\Users\Pauliniment\source\repos\Bohol-SearchSort\Bohol-SearchSort\obj\Debug\Bohol-SearchSort.csproj.AssemblyReference.cache
+C:\Users\Pauliniment\source\repos\Bohol-SearchSort\Bohol-SearchSort\obj\Debug\MainWindow.g.cs
+C:\Users\Pauliniment\source\repos\Bohol-SearchSort\Bohol-SearchSort\obj\Debug\App.g.cs
+C:\Users\Pauliniment\source\repos\Bohol-SearchSort\Bohol-SearchSort\obj\Debug\Bohol-SearchSort_MarkupCompile.cache
+C:\Users\Pauliniment\source\repos\Bohol-SearchSort\Bohol-SearchSort\obj\Debug\Bohol-SearchSort_MarkupCompile.lref
+C:\Users\Pauliniment\source\repos\Bohol-SearchSort\Bohol-SearchSort\obj\Debug\MainWindow.baml
+C:\Users\Pauliniment\source\repos\Bohol-SearchSort\Bohol-SearchSort\obj\Debug\Bohol-SearchSort.g.resources
+C:\Users\Pauliniment\source\repos\Bohol-SearchSort\Bohol-SearchSort\obj\Debug\Bohol_SearchSort.Properties.Resources.resources
+C:\Users\Pauliniment\source\repos\Bohol-SearchSort\Bohol-SearchSort\obj\Debug\Bohol-SearchSort.csproj.GenerateResource.cache
+C:\Users\Pauliniment\source\repos\Bohol-SearchSort\Bohol-SearchSort\obj\Debug\Bohol-SearchSort.csproj.CoreCompileInputs.cache
+C:\Users\Pauliniment\source\repos\Bohol-SearchSort\Bohol-SearchSort\obj\Debug\Bohol-SearchSort.exe
+C:\Users\Pauliniment\source\repos\Bohol-SearchSort\Bohol-SearchSort\obj\Debug\Bohol-SearchSort.pdb
+C:\Users\Pauliniment\source\repos\Bohol-SearchSort\Bohol-SearchSort\obj\Debug\Bohol-SearchSort.exe.config
